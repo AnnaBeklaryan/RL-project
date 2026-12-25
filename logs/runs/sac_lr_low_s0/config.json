@@ -1,0 +1,22 @@
+{
+  "algo": "sac",
+  "seed": 0,
+  "variant": "lr_low",
+  "timesteps": 1000000,
+  "eval_freq": 10000,
+  "eval_episodes": 10,
+  "ckpt_freq": 50000,
+  "device": "cuda",
+  "logdir": "logs/runs",
+  "env": "HalfCheetah-v5",
+  "hparams": {
+    "normalize": false,
+    "n_envs": 1,
+    "learning_starts": 10000,
+    "learning_rate": 9.999999999999999e-05,
+    "batch_size": 256,
+    "buffer_size": 1000000,
+    "gamma": 0.99,
+    "tau": 0.005
+  }
+}

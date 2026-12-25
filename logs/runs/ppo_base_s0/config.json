@@ -1,0 +1,41 @@
+{
+  "algo": "ppo",
+  "seed": 0,
+  "variant": "base",
+  "timesteps": 1000000,
+  "eval_freq": 10000,
+  "eval_episodes": 10,
+  "ckpt_freq": 50000,
+  "device": "cpu",
+  "logdir": "logs/runs",
+  "env": "HalfCheetah-v5",
+  "hparams": {
+    "normalize": true,
+    "n_envs": 1,
+    "n_steps": 512,
+    "batch_size": 64,
+    "gamma": 0.98,
+    "learning_rate": 2.0633e-05,
+    "ent_coef": 0.000401762,
+    "clip_range": 0.1,
+    "n_epochs": 20,
+    "gae_lambda": 0.92,
+    "max_grad_norm": 0.8,
+    "vf_coef": 0.58096,
+    "policy_kwargs": {
+      "log_std_init": -2,
+      "ortho_init": false,
+      "activation_fn": "relu",
+      "net_arch": {
+        "pi": [
+          256,
+          256
+        ],
+        "vf": [
+          256,
+          256
+        ]
+      }
+    }
+  }
+}
